@@ -1,0 +1,6 @@
+{
+  "name": "تاجِ سد — بلاک‌اوت پیست",
+  "description": "بلاک‌اوت سه‌بعدی و تعاملی پیست مسابقه‌ای ۴٬۰۰۰ متری تاجِ سد با قابلیت بررسی ارتفاع، زوایای دوربین و مقایسه درخت‌های سه‌بعدی و ضربدری (X-Tree).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
